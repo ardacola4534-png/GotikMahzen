@@ -1,0 +1,81 @@
+<!-- Bu SVG içeriğini 3 ayrı dosya olarak kaydet:
+     favicon.svg, icon-192.svg, icon-512.svg
+     Üçü de aynı içerik olacak. -->
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Arka plan: derin siyah kare, hafif yuvarlatılmış -->
+  <rect width="512" height="512" rx="80" fill="#0a0a0a"/>
+
+  <!-- Kan kırmızısı iç çerçeve hissi -->
+  <rect x="18" y="18" width="476" height="476" rx="66"
+        fill="none" stroke="#3a0202" stroke-width="3" opacity="0.7"/>
+
+  <!-- Ana yarasa gövdesi — simetrik, sivri, zarif -->
+  <path d="
+    M256 230
+    C245 195, 210 170, 165 155
+    C135 145, 100 148, 72 158
+    C95 168, 112 182, 118 200
+    C100 194, 76 192, 54 200
+    C72 208, 90 220, 96 235
+    C80 230, 62 232, 48 242
+    C66 246, 84 250, 94 262
+    C88 256, 80 260, 76 270
+    C90 268, 104 268, 114 278
+    C118 268, 126 260, 138 258
+    C148 272, 172 282, 200 284
+    C220 286, 242 282, 256 276
+    C270 282, 292 286, 312 284
+    C340 282, 364 272, 374 258
+    C386 260, 394 268, 398 278
+    C408 268, 422 268, 436 270
+    C432 260, 424 256, 418 262
+    C428 250, 446 246, 464 242
+    C450 232, 432 230, 416 235
+    C422 220, 440 208, 458 200
+    C444 192, 426 194, 408 200
+    C414 182, 431 168, 454 158
+    C426 148, 391 145, 361 155
+    C316 170, 281 195, 270 230
+    Z
+  " fill="#5c0404"/>
+
+  <!-- Kanat damarları — sol -->
+  <path d="M256 230 C230 215, 195 200, 155 195"
+        stroke="#800000" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M256 230 C235 225, 205 222, 168 228"
+        stroke="#800000" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Kanat damarları — sağ -->
+  <path d="M256 230 C282 215, 317 200, 357 195"
+        stroke="#800000" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M256 230 C277 225, 307 222, 344 228"
+        stroke="#800000" stroke-width="1.5" fill="none" opacity="0.4"/>
+
+  <!-- Vücüt merkezi / kafa -->
+  <ellipse cx="256" cy="258" rx="22" ry="26" fill="#3a0202"/>
+
+  <!-- Gözler — parlak kırmızı -->
+  <circle cx="246" cy="250" r="7" fill="#cc0000"/>
+  <circle cx="266" cy="250" r="7" fill="#cc0000"/>
+  <circle cx="246" cy="250" r="4" fill="#ff3333"/>
+  <circle cx="266" cy="250" r="4" fill="#ff3333"/>
+  <circle cx="244" cy="248" r="1.5" fill="#ffaaaa" opacity="0.8"/>
+  <circle cx="264" cy="248" r="1.5" fill="#ffaaaa" opacity="0.8"/>
+
+  <!-- Kulak çıkıntıları / tepeler -->
+  <path d="M240 232 L248 218 L256 232 Z" fill="#4a0303"/>
+  <path d="M256 232 L264 218 L272 232 Z" fill="#4a0303"/>
+
+  <!-- Alt dişler / küçük sivri uçlar -->
+  <path d="M248 278 L252 290 L256 278 Z" fill="#3a0202"/>
+  <path d="M256 278 L260 290 L264 278 Z" fill="#3a0202"/>
+
+  <!-- Dekoratif: hafif kırmızı parıltı ortada -->
+  <ellipse cx="256" cy="256" rx="60" ry="40"
+           fill="none" stroke="#5c0404" stroke-width="1" opacity="0.3"/>
+
+  <!-- Dış halka şeklinde zarif çerçeve işareti -->
+  <circle cx="256" cy="256" r="230"
+          fill="none" stroke="#3a0202" stroke-width="1.5" opacity="0.25"/>
+</svg>
